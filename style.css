@@ -1,0 +1,239 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+  background-color: black;
+  color: whitesmoke;
+}
+
+/* ───── NAVBAR ───── */
+.topnav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 16px 0;
+  background-color: black;
+  border-bottom: 1px solid dimgray;
+}
+
+.name {
+  font-size: 14px;
+  font-weight: 500;
+  color: gold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 13px;
+  color: gray;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+/* ───── HERO ───── */
+#hero {
+  padding: 120px 0 70px;
+  border-bottom: 1px solid dimgray;
+}
+
+.label {
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: gold;
+  margin-bottom: 14px;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-weight: 600;
+  letter-spacing: -1px;
+  line-height: 1.1;
+  margin-bottom: 16px;
+  color: white;
+}
+
+.description {
+  font-size: 15px;
+  color: lightgray;
+  max-width: 480px;
+  margin-bottom: 28px;
+}
+
+.contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.contact-row a {
+  font-size: 13px;
+  color: silver;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.contact-row a:hover {
+  color: gold;
+}
+
+/* ───── SECTIONS ───── */
+section {
+  padding: 64px 0;
+}
+
+.alt {
+  background-color: black;
+}
+
+.section-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: gold;
+  margin-bottom: 6px;
+}
+
+.section-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 32px;
+}
+
+/* ───── ABOUT ───── */
+.section-description {
+  color: silver;
+  max-width: 680px;
+  font-size: 15px;
+  line-height: 1.9;
+  padding-left: 20px;
+}
+
+/* ───── SKILLS ───── */
+.skill {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: lightskyblue;
+  margin-bottom: 10px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tags span {
+  padding: 4px 12px;
+  font-size: 12.5px;
+  border-radius: 100px;
+  background-color: dimgray;
+  color: gainsboro;
+}
+
+.tags span:hover {
+  color: gold;
+}
+
+/* ───── PROJECTS ───── */
+.project-item {
+  padding-left: 18px;
+}
+
+.project-item h5 {
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  margin: 6px 0;
+}
+
+.project-item p {
+  font-size: 13.5px;
+  color: gray;
+  margin-bottom: 12px;
+}
+
+
+/* ───── EDUCATION ───── */
+.edu-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.edu-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px 0;
+  border-bottom: 1px solid dimgray;
+}
+
+.edu-item h3,
+.edu-item h5 {
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+}
+
+.edu-item p {
+  font-size: 13px;
+  color: gray;
+}
+
+.edu-year {
+  font-size: 11px;
+  color: gold;
+}
+
+.score {
+  font-size: 12.5px;
+  padding: 4px 12px;
+  background-color: black;
+  white-space: nowrap;
+}
+
+/* ───── CERTIFICATIONS ───── */
+.cert-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.cert-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 0;
+  border-bottom: 1px solid dimgray;
+}
+
+.cert-item h6 {
+  font-size: 14px;
+  font-weight: 500;
+  color: white;
+}
+
+.cert-item span {
+  font-size: 12px;
+  color: gray;
+  white-space: nowrap;
+}
